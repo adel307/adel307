@@ -178,7 +178,7 @@ I'm open to freelance work and full-stack engineering opportunities:
 
 - 📩 **Email:** [adel.307.ahmed@gmail.com](mailto:adel.307.ahmed@gmail.com)
 - 🌐 **Portfolio:** [adel307.github.io/portfulio](https://adel307.github.io/portfulio/)
-- 💼 **LinkedIn:** [www.linkedin.com/in/adel-ahmed-alboshy](www.linkedin.com/in/adel-ahmed-alboshy)
+- 💼 **LinkedIn:** [www.linkedin.com/in/adel-ahmed-alboshy](https://www.linkedin.com/in/adel-ahmed-alboshy/)
 - 💻 **GitHub:** [github.com/adel307](https://github.com/adel307)
 
 <p align="center">
