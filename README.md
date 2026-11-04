@@ -5,17 +5,17 @@
 </h3>
 
 <p align="center">
+  <a href="https://drive.google.com/file/d/1bJjYbn12xZCsq6YX88em7zAUqZO2-sS2/view?usp=drive_link">
+    <img src="https://img.shields.io/badge/CV-1E1E1E?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV" />
+  </a>
   <a href="mailto:adel.307.ahmed@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-1E1E1E?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
   <a href="https://adel307.github.io/portfulio/">
-    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-1E1E1E?style=for-the-badge&logo=firefox&logoColor=FF7139" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/adel-ahmed-20b956379">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/adel307">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/LinkedIn-1E1E1E?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
 </p>
 
@@ -83,13 +83,21 @@ A comprehensive payment system designed to facilitate secure and efficient finan
 
 ---
 
-### 🌐 Naharco International
+### 🌐 Roadmap Academy
 **Bilingual Corporate Website**
 
-A bilingual company website presenting core services, blog content, and contact management, built collaboratively from the ground up.
+An educational platform for showcasing courses and their content, watching video lessons, and saving lessons for future reference. The project was built using Next.js, React, and TypeScript, and features a responsive design that supports both light and dark modes.
 
-**Tech Stack:** HTML5, CSS3, JavaScript  
-🔗 **Live:** [Naharco International](https://adel307.github.io/naharco-alduwlya-company/)
+**Tech Stack:** 
+    Next.js 16 مع App Router
+    React 19 وTypeScript
+    Tailwind CSS 4
+    Zustand للحالة والتخزين المحلي
+    next-themes لتبديل السمة
+    YouTube Data API عبر googleapis
+    Lucide React للأيقونات
+  
+🔗 **Live:** [Roadmap Academy](https://roadmap-course-player-page.vercel.app/)
 
 ---
 
@@ -170,7 +178,7 @@ I'm open to freelance work and full-stack engineering opportunities:
 
 - 📩 **Email:** [adel.307.ahmed@gmail.com](mailto:adel.307.ahmed@gmail.com)
 - 🌐 **Portfolio:** [adel307.github.io/portfulio](https://adel307.github.io/portfulio/)
-- 💼 **LinkedIn:** [linkedin.com/in/adel-ahmed-20b956379](https://linkedin.com/in/adel-ahmed-20b956379)
+- 💼 **LinkedIn:** [www.linkedin.com/in/adel-ahmed-alboshy](www.linkedin.com/in/adel-ahmed-alboshy)
 - 💻 **GitHub:** [github.com/adel307](https://github.com/adel307)
 
 <p align="center">
