@@ -25,7 +25,7 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://adel307.github.io/portfulio/">
+      <a href="https://adel307.github.io/portfolio/">
         <img src="https://img.shields.io/badge/Portfolio-1e1b4b?style=for-the-badge&logo=firefox&logoColor=67e8f9" alt="Portfolio" />
       </a>
       <br/>
