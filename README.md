@@ -9,8 +9,8 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://drive.google.com/file/d/1bJjYbn12xZCsq6YX88em7zAUqZO2-sS2/view?usp=drive_link">
-        <img src="https://drive.google.com/file/d/1HsEs1BZiNDISTaoCYfj5v1eDS_Ni68Y9/view?usp=drive_link" alt="Download CV" />
+      <a href="https://drive.google.com/file/d/1HsEs1BZiNDISTaoCYfj5v1eDS_Ni68Y9/view?usp=drive_link">
+        <img src="https://img.shields.io/badge/Download_CV-1e1b4b?style=for-the-badge&logo=googledrive&logoColor=c4b5fd" alt="Download CV" />
       </a>
       <br/>
       <sub>My Resume & Experience</sub>
