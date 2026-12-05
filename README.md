@@ -144,7 +144,7 @@ An **online course platform** for browsing courses, watching video lessons, and 
 
 | Member | Portfolio |
 | :---: | :---: |
-| **Adel Al-Boshy** (Co-founder) | [adel307.github.io/portfulio](https://adel307.github.io/portfulio/) |
+| **Adel Al-Boshy** (Co-founder) | [adel307.github.io/Portfolio](https://adel307.github.io/Portfolio/) |
 | **Islam Hamdy** | [islam-portfolio-phi.vercel.app](https://islam-portfolio-phi.vercel.app/) |
 | **Ahmed Eid** | [ahmed1eid.github.io/MyPortufolio](https://ahmed1eid.github.io/MyPortufolio/) |
 
@@ -204,7 +204,7 @@ An **online course platform** for browsing courses, watching video lessons, and 
 I'm looking for my **first full-time role at a company**, and I'm also open to freelance projects.
 
 - 📩 **Email:** [adel.307.ahmed@gmail.com](mailto:adel.307.ahmed@gmail.com)
-- 🌐 **Portfolio:** [adel307.github.io/portfulio](https://adel307.github.io/portfulio/)
+- 🌐 **Portfolio:** [adel307.github.io/Portfolio](https://adel307.github.io/Portfolio/)
 - 💼 **LinkedIn:** [linkedin.com/in/adel-ahmed-alboshy](https://www.linkedin.com/in/adel-ahmed-alboshy)
 - 💻 **GitHub:** [github.com/adel307](https://github.com/adel307)
 
